@@ -1,6 +1,7 @@
 require("Stack")
 require("card_abilities")
--- Macros
+
+-- Macros --------------------------------------------
 MAX_HAND_SIZE = 7
 DECK_SIZE = 20
 STARTING_HAND = 3
@@ -15,10 +16,10 @@ function Board:constructor()
     local self = {}
     setmetatable(self, Board)
     self.players = {{},{}}
-    self.state = ""                 -- staging, revealing, scoring, gameOver
-    self.currentTurn = 1            -- 1 = player, 2 = opponent
+    self.state = ""                                     -- staging, revealing, scoring, gameOver
+    self.currentTurn = 1                                -- 1 = player, 2 = opponent
     self.revealDuration = 0.5
-    self.winner = math.random(2)              -- who reveals first
+    self.winner = math.random(2)                        -- who reveals first
     self.player_order_buffer = {}
     self.opp_order_buffer = {}
     self.round = 0

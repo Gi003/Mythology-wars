@@ -15,3 +15,5 @@ function Player:constructor(name)
     locations = {{}, {}, {}} -- 3 locations, each can hold 4 cards
     return self
 end
+
+return Player
