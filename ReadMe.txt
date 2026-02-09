@@ -1,3 +1,1 @@
-# Mythology Wars - Card Game
-
-## Using LOVE2D in LUA enviornment 
+A card game made in LUA LOVE2D 
