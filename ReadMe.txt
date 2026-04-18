@@ -1,1 +1,1 @@
-A card game made in LUA LOVE2D 
+Turn based card game made to illustrate a number of effective programming patterns for maintainability and performance.
